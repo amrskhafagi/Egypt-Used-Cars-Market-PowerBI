@@ -4,7 +4,7 @@ This interactive report explores Egypt's used-car market. The project post descr
 
 ## Data preparation
 
-The LinkedIn post describes a Power Query workflow to remove duplicates, organize columns, handle missing values, clean price and mileage fields, extract model year from listing titles, and categorize transmission from vehicle features. Records without enough information are marked "Not Specified".
+The LinkedIn post describes a Power Query workflow to remove duplicates, organize columns, handle missing values, clean price and mileage fields, extract model year from listing titles, and categorize transmission from vehicle features. Transmission cases without enough information are marked `Not Specified`.
 
 The project adds `Has_AC`, `Has_PowerSteering`, `Has_RemoteControl`, and `Ad_ID` fields, and uses DAX to create dashboard KPIs.
 
